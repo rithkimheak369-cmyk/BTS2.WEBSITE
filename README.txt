@@ -14,7 +14,7 @@ A responsive bilingual (English / Khmer) luxury-modern starter website built wit
 
 ## Before publishing — important customizations
 1. Replace `+855 XX XXX XXX` and the `tel:+85500000000` link with your real business phone number.
-2. Replace `https://t.me/yourtelegram` with your real Telegram link.
+2. The Telegram contact link is set to `https://t.me/TOM01_N1`.
 3. Replace the Facebook link with your BTS2 Facebook Page URL.
 4. Replace sample stock photos with real BTS2 project photos. The project gallery is explicitly marked as illustrative.
 5. Confirm the Khmer wording, service scope, business address and contact details before launch.
